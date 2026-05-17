@@ -1,0 +1,15 @@
+{
+  "short_name": "MoodLog",
+  "name": "MoodLog - 気分と生活ログ",
+  "description": "気分・生活・天気を記録してAIが分析するウェルネスアプリ",
+  "icons": [
+    { "src": "icon-192.png", "type": "image/png", "sizes": "192x192", "purpose": "any maskable" },
+    { "src": "icon-512.png", "type": "image/png", "sizes": "512x512", "purpose": "any maskable" }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f4f0",
+  "theme_color": "#f7f4f0",
+  "lang": "ja"
+}
